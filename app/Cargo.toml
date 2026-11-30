@@ -13,7 +13,7 @@ workspace = true
 [dependencies]
 png = "0.18"
 egui = { version = "0.37", default-features = false, features = ["default_fonts"] }
-tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
+tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 minisign-verify = "0.3"
